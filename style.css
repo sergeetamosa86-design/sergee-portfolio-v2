@@ -733,3 +733,72 @@ body.dark-mode .gallery-slot {
     float: none;
   }
 }
+
+img {
+  cursor: zoom-in;
+}
+
+.lightbox-dialog img {
+  cursor: default;
+}
+
+.lightbox-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(15, 23, 42, 0.85);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox-backdrop.open {
+  display: flex;
+}
+
+.lightbox-dialog {
+  position: relative;
+  max-width: 820px;
+  width: 100%;
+  background: #0f172a;
+  border: 2px solid var(--accent, #2563eb);
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.lightbox-dialog img {
+  max-width: 100%;
+  max-height: 72vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  background: var(--accent, #2563eb);
+}
+
+.lightbox-caption {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: #e2e8f0;
+}
