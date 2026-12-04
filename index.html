@@ -338,6 +338,14 @@
     <p class="footer-sub">Computer Programming (Term 2) – Final Project</p>
   </footer>
 
+  <div id="lightbox-modal" class="lightbox-backdrop" onclick="handleLightboxBackdrop(event)">
+  <div class="lightbox-dialog">
+    <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+</div>
+
   <!-- JAVASCRIPT -->
   <script>
     // 1. Dynamic Greeting on Load
@@ -738,6 +746,44 @@
       resize();
       requestAnimationFrame((t) => { last = t; loop(t); });
     })();
+
+    document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("img").forEach((img) => {
+    if (img.id === "lightbox-img") return;
+    img.addEventListener("click", () => {
+      if (!img.getAttribute("src")) return;
+      const caption =
+        img.getAttribute("alt") ||
+        img.closest(".gallery-slot, .hobby-slide, .img-box")?.querySelector(".slide-caption")?.textContent ||
+        "";
+      openLightbox(img.getAttribute("src"), caption);
+    });
+  });
+});
+
+function openLightbox(src, caption) {
+  const modal = document.getElementById("lightbox-modal");
+  const lbImg = document.getElementById("lightbox-img");
+  const lbCap = document.getElementById("lightbox-caption");
+  if (!modal || !lbImg || !lbCap) return;
+  lbImg.src = src;
+  lbImg.alt = caption || "Zoomed Image";
+  lbCap.textContent = caption || "";
+  modal.classList.add("open");
+}
+
+function closeLightbox() {
+  const modal = document.getElementById("lightbox-modal");
+  if (modal) modal.classList.remove("open");
+}
+
+function handleLightboxBackdrop(e) {
+  if (e.target.id === "lightbox-modal") closeLightbox();
+}
+
+window.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") closeLightbox();
+});
   </script>
 
 </body>
