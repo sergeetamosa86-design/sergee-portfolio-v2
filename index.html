@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Getting to Know Me: Joshe Sergee Tamosa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO HEADER (#home) -->
+  <header class="header" id="home">
+    <div class="header-content">
+      <span class="badge">Term 2 Final Project • Personal Portfolio</span>
+      <h1>Getting to Know Me: My Personal Website</h1>
+      <p>Hi! I'm <strong>Joshe Sergee Tamosa</strong> — welcome to my personal space on the web.</p>
+      <div id="greeting-display" class="greeting-pill">Welcome, Visitor!</div>
+      <div class="countdown-box">
+        <span>⏳ Project Due In (Dec 5, 2026 11:59 PM):</span>
+        <strong id="due-countdown">Loading...</strong>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY TOP NAVIGATION -->
+  <nav class="topnav" id="navbar">
+    <a href="#home" class="active">Home</a>
+    <a href="#who-am-i">Who Am I?</a>
+    <a href="#family">My Family</a>
+    <a href="#friends">My Friends</a>
+    <a href="#circle">Other Circle</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#dreams">Dreams</a>
+    <a href="#games">Favorite Games</a>
+    <a href="#lessons">Term 2 Lessons</a>
+    <a href="#faq-guestbook">Q&A & Guestbook</a>
+    <a href="javascript:void(0)" class="theme-btn" onclick="toggleDarkMode()">🌓 Theme</a>
+  </nav>
+
+  <!-- MAIN TWO-COLUMN LAYOUT -->
+  <main class="row">
+
+    <!-- LEFT COLUMN (75% - Main Sections) -->
+    <div class="leftcolumn">
+
+      <!-- 1. WHO AM I? -->
+      <section class="card" id="who-am-i">
+        <div class="card-header">
+          <h2>Who Am I?</h2>
+          <span class="tag">Introduction</span>
+        </div>
+        <h5>Personal Background & Identity</h5>
+        <div class="img-box">
+          <img src="profile-banner.jpg" alt="Joshe Sergee Tamosa" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="placeholder-fallback">[Add profile-banner.jpg]</div>
+        </div>
+        <ul class="info-grid">
+          <li><strong>Full Name:</strong> Joshe Sergee Tamosa</li>
+          <li><strong>Age:</strong> 18 Years Old</li>
+          <li><strong>Strand / School:</strong> Grade 11 Tech-Pro-ICT (LCBA)</li>
+          <li><strong>Hometown:</strong> Calamba, Laguna</li>
+        </ul>
+        <p>Hey there! I'm <strong>Joshe Sergee Tamosa</strong>, an 18-year-old Senior High School student from Calamba, Laguna. I'm someone who enjoys balancing tech and active life whether I'm building websites and coding in class, hitting the basketball court, or spending time with animals. I value genuine friendships, loyalty, and continuously learning new skills that help me grow every day.</p>
+        <button type="button" class="btn" onclick="showFunFact()">✨ Reveal a Fun Fact</button>
+        <p id="fun-fact-text" class="dynamic-note"></p>
+      </section>
+
+      <!-- 2. MY FAMILY -->
+      <section class="card" id="family">
+        <div class="card-header">
+          <h2>My Family</h2>
+          <span class="tag">Roots</span>
+        </div>
+        <h5>The People Who Shape Who I Am</h5>
+        <div class="img-box">
+          <img src="family.jpg" alt="My Family" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="placeholder-fallback">[Add family.jpg]</div>
+        </div>
+        <p>My family is the foundation of everything I do. Through every school deadline, challenge, and milestone, they are always behind me with constant support, guidance, and encouragement. They taught me the importance of hard work, respect, and staying grounded no matter how big my dreams get.</p>
+
+        <!-- Clickable Family Flip Cards -->
+        <div class="flip-grid">
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <strong>👨‍👩‍👦 Parents</strong>
+                <span>Tap to flip</span>
+              </div>
+              <div class="flip-back">
+                <p>My constant guides who teach me discipline, respect, and patience every day.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <strong> brothers / Siblings</strong>
+                <span>Tap to flip</span>
+              </div>
+              <div class="flip-back">
+                <p>Always there for shared laughs, school grind moments, and solid support.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <strong>🏡 Home Base</strong>
+                <span>Tap to flip</span>
+              </div>
+              <div class="flip-back">
+                <p>My safe space in Calamba where I recharge after busy days.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. MY FRIENDS -->
+      <section class="card" id="friends">
+        <div class="card-header">
+          <h2>My Friends</h2>
+          <span class="tag">Day Ones</span>
+        </div>
+        <h5>My OG Squad Since Grade 7</h5>
+        <div class="img-box">
+          <img src="friends.jpg" alt="My OG Friends" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="placeholder-fallback">[Add friends.jpg]</div>
+        </div>
+        <p>These are my <strong>OG friends since Grade 7</strong>—the ones who have been with me through all the ups and downs over the years. No matter how busy life gets, they are always there for me whenever I need advice, a good laugh, or someone to lean on. From random hangouts after class to unforgettable inside jokes, they truly feel like second family.</p>
+      </section>
+
+      <!-- 4. MY OTHER CIRCLE / RELATIVES -->
+      <section class="card" id="circle">
+        <div class="card-header">
+          <h2>My Other Circle / Relatives</h2>
+          <span class="tag">Community</span>
+        </div>
+        <h5>Classmates, Extended Friends & People Who Inspire Me</h5>
+        <div class="img-box">
+          <img src="circle.jpg" alt="My Other Circle and Relatives" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="placeholder-fallback">[Add circle.jpg]</div>
+        </div>
+        <p>Outside of my day-one squad, I'm grateful to have another awesome circle of friends and classmates in my Grade 9 & 10 Journey, along with supportive relatives. Sharing group projects, everyday classroom laughs, and basketball runs with them makes every school day more memorable and keeps me motivated.</p>
+      </section>
+
+      <!-- 5. HOBBIES / OTHER ACTIVITIES -->
+      <section class="card" id="hobbies">
+        <div class="card-header">
+          <h2>Hobbies & Other Activities</h2>
+          <span class="tag">Passions</span>
+        </div>
+        <h5>Basketball, Music, Mobile Gaming & Everyday Pastimes</h5>
+
+        <!-- Hobbies Photo Slideshow -->
+        <div class="slideshow-container" id="hobbies-slideshow">
+          <div class="hobby-slide fade">
+            <div class="slide-number">1 / 3</div>
+            <img src="hobbies.jpg" alt="Basketball and Hobbies 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="placeholder-fallback">[Add hobbies.jpg]</div>
+            <div class="slide-caption">Basketball Runs — Staying Active & Competitive</div>
+          </div>
+
+          <div class="hobby-slide fade">
+            <div class="slide-number">2 / 3</div>
+            <img src="hobbies2.jpg" alt="Listening to Music" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="placeholder-fallback">[Add hobbies2.jpg]</div>
+            <div class="slide-caption">Listening to Music — Unwinding & Staying in the Zone</div>
+          </div>
+
+          <div class="hobby-slide fade">
+            <div class="slide-number">3 / 3</div>
+            <img src="hobbies3.jpg" alt="Mobile Gaming" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="placeholder-fallback">[Add hobbies3.jpg]</div>
+            <div class="slide-caption">Mobile Gaming — Grinding Rank & Squad Matches</div>
+          </div>
+
+          <button type="button" class="slide-prev" onclick="changeHobbySlide(-1)" aria-label="Previous Slide">&#10094;</button>
+          <button type="button" class="slide-next" onclick="changeHobbySlide(1)" aria-label="Next Slide">&#10095;</button>
+        </div>
+
+        <div class="slide-dots">
+          <span class="dot active" onclick="goToHobbySlide(0)"></span>
+          <span class="dot" onclick="goToHobbySlide(1)"></span>
+          <span class="dot" onclick="goToHobbySlide(2)"></span>
+        </div>
+
+        <div class="pill-list">
+          <span class="pill">🏀 Playing Basketball</span>
+          <span class="pill">🎵 Listening to Music</span>
+          <span class="pill">🎮 Mobile Gaming</span>
+          
+        </div>
+        <p><strong>Basketball</strong> is my favorite sport and go-to way to stay active, clear my mind, and compete with friends. Aside from hitting the court, I also enjoy playing games during my downtime, listening to music, and hanging out with pets.</p>
+      </section>
+
+      <!-- 6. MY DREAMS / AMBITIONS -->
+      <section class="card" id="dreams">
+        <div class="card-header">
+          <h2>My Dreams & Ambitions</h2>
+          <span class="tag">Future Veterinarian</span>
+        </div>
+        <h5>Goals & Plans for the Future</h5>
+        <div class="img-box">
+          <img src="dreams.jpg" alt="My Dream to Become a Veterinarian" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="placeholder-fallback">[Add dreams.jpg]</div>
+        </div>
+        <p>My biggest dream is to become a licensed <strong>Veterinarian</strong>. Because of my genuine love for cats, dogs, and all kinds of animals, I want to dedicate my future career to keeping pets healthy, treating injured or sick animals, and helping pet owners take the best care of their companions. Alongside that, I hope to make my family proud and build a stable, meaningful life.</p>
+      </section>
+
+      <!-- 7. MY FAVORITE GAMES -->
+      <section class="card" id="games">
+        <div class="card-header">
+          <h2>My Favorite Games</h2>
+          <span class="tag">ML, CODM & Sprint Bot</span>
+        </div>
+        <h5>Online Favorites & Sprint Bot Endless Runner</h5>
+        <p><strong>My Top Online Games:</strong> When I want to unwind or squad up with friends, I love playing <strong>Mobile Legends: Bang Bang (ML)</strong> and <strong>Call of Duty: Mobile (CODM)</strong>. Both games keep me hooked because of the fast-paced teamwork, strategy, and clutch moments with the squad.</p>
+
+        <!-- Sprint Bot: HTML5 Canvas Endless Runner -->
+        <div class="game-container">
+          <h3>🤖 Sprint Bot (Endless Runner)</h3>
+          <p class="game-hint"><strong>Space / Up / W:</strong> Jump (hold higher) • <strong>Down / S:</strong> Duck / Fast-fall • <strong>Click / Tap:</strong> Start or Jump</p>
+          <canvas id="game"></canvas>
+        </div>
+      </section>
+
+      <!-- 8. LESSONS LEARNED FROM TERM 2 -->
+      <section class="card" id="lessons">
+        <div class="card-header">
+          <h2>Lessons Learned from Term 2</h2>
+          <span class="tag">Reflection</span>
+        </div>
+        <h5>HTML, CSS, and JavaScript Takeaways</h5>
+        <p>Term 2 in Computer Programming taught me how to turn ideas into an interactive, responsive website:</p>
+        <ul class="lesson-list">
+          <li><strong>HTML (Structure):</strong> Organizing content into semantic headers, navigation bars, cards, lists, and sections.</li>
+          <li><strong>CSS (Design & Responsiveness):</strong> Styling layouts with color palettes, responsive grids, hover transitions, and <code>@media</code> queries for mobile and desktop screens.</li>
+          <li><strong>JavaScript (Interactivity):</strong> Bringing pages to life using DOM manipulation, dynamic greetings, theme switching, and interactive HTML5 Canvas games like Sprint Bot.</li>
+        </ul>
+      </section>
+
+      <!-- 9. ASK ME ANYTHING (FAQ) & GUESTBOOK -->
+      <section class="card" id="faq-guestbook">
+        <div class="card-header">
+          <h2>Ask Me Anything & Guestbook</h2>
+          <span class="tag">Interactive</span>
+        </div>
+        <h5>Quick Q&A and Visitor Notes</h5>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">Why do you want to become a Veterinarian?</button>
+          <div class="faq-answer">I genuinely love dogs, cats, and animals, and I want a career where I can help heal and care for them.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">What are your go-to games after class?</button>
+          <div class="faq-answer">Mobile Legends (ML), Call of Duty: Mobile (CODM), and testing out browser games like Sprint Bot.</div>
+        </div>
+
+        <form class="guestbook-form" onsubmit="addGuestEntry(event)">
+          <h6>Leave a Guestbook Note</h6>
+          <input type="text" id="guest-name" placeholder="Your name" required />
+          <input type="text" id="guest-msg" placeholder="Write a short message..." required />
+          <button type="submit" class="btn">Post Note</button>
+        </form>
+        <ul id="guestbook-list" class="guestbook-list"></ul>
+      </section>
+
+    </div>
+
+    <!-- RIGHT COLUMN (25% - Sidebar) -->
+    <aside class="rightcolumn">
+      <div class="card profile-card">
+        <h2>About Me</h2>
+        <div class="avatar-box">
+          <img src="avatar.jpg" alt="Joshe Sergee Tamosa" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="placeholder-fallback">[avatar.jpg]</div>
+        </div>
+        <h3>Joshe Sergee Tamosa</h3>
+        <p class="subtitle">18 • Calamba, Laguna</p>
+        <p>An animal lover at heart who adores dogs and cats, enjoys playing basketball and online games, and dreams of becoming a Veterinarian someday.</p>
+        <button type="button" class="btn full-width" onclick="sayHello()">👋 Say Hello!</button>
+      </div>
+
+      <!-- Make It Yours: Accent Color Picker -->
+      <div class="card">
+        <h3>Make It Yours</h3>
+        <p class="small-muted">Pick an accent color:</p>
+        <div class="color-swatches">
+          <button type="button" class="swatch" style="background:#2563eb;" onclick="setAccent('#2563eb','#1e3a8a')" title="Royal Blue"></button>
+          <button type="button" class="swatch" style="background:#0d9488;" onclick="setAccent('#0d9488','#115e59')" title="Teal"></button>
+          <button type="button" class="swatch" style="background:#7c3aed;" onclick="setAccent('#7c3aed','#4c1d95')" title="Violet"></button>
+          <button type="button" class="swatch" style="background:#e11d48;" onclick="setAccent('#e11d48','#881337')" title="Rose"></button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Snapshot Gallery</h3>
+        <div class="mini-gallery">
+          <div class="gallery-slot">
+            <img src="memory1.jpg" alt="Memory 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <span>[memory1.jpg]</span>
+          </div>
+          <div class="gallery-slot">
+            <img src="memory2.jpg" alt="Memory 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <span>[memory2.jpg]</span>
+          </div>
+          <div class="gallery-slot">
+            <img src="memory3.jpg" alt="Memory 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <span>[memory3.jpg]</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Quick Navigation</h3>
+        <ul class="quick-links">
+          <li><a href="#home">↑ Back to Top (#home)</a></li>
+          <li><a href="#who-am-i">→ Who Am I?</a></li>
+          <li><a href="#hobbies">→ Hobbies Slideshow</a></li>
+          <li><a href="#dreams">→ Future Veterinarian</a></li>
+          <li><a href="#games">→ Play Sprint Bot</a></li>
+        </ul>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <button type="button" class="btn celebrate-btn" onclick="celebrateProject()">🎉 Celebrate!</button>
+    <p id="celebrate-note" class="celebrate-note"></p>
+    <p>&copy; 2026 <strong>Joshe Sergee Tamosa</strong> • Getting to Know Me: My Personal Website</p>
+    <p class="footer-contact">
+      <strong>Address:</strong> Barangay Looc, Calamba, Laguna &nbsp;|&nbsp;
+      <strong>Contact Number:</strong> 0950-343-9789
+    </p>
+    <p class="footer-sub">Computer Programming (Term 2) – Final Project</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // 1. Dynamic Greeting on Load
+    window.addEventListener("DOMContentLoaded", () => {
+      const hour = new Date().getHours();
+      const greetEl = document.getElementById("greeting-display");
+      if (hour < 12) greetEl.textContent = "☀️ Good Morning! Welcome to Sergee portfolio.";
+      else if (hour < 18) greetEl.textContent = "🌤️ Good Afternoon! Welcome to Sergee portfolio.";
+      else greetEl.textContent = "🌙 Good Evening! Welcome to Joshe's portfolio.";
+    });
+
+    // 2. Interactive Visitor Prompt
+    function sayHello() {
+      const name = prompt("Hi! I'm Joshe. What's your name?");
+      if (name && name.trim() !== "") {
+        alert("Nice to meet you, " + name.trim() + "! Thanks for checking out my website.");
+      } else {
+        alert("Thanks for checking out my website!");
+      }
+    }
+
+    // 3. Rotating Fun Facts
+    const facts = [
+      "I have a huge soft spot for both cats and dogs—which is why I want to become a Veterinarian!",
+      "My OG barkada has been solid since Grade 7!",
+      "Nothing beats a good basketball run or a clutch win in ML and CODM.",
+      "I built this responsive portfolio and integrated the Sprint Bot game using HTML, CSS, and JavaScript!"
+    ];
+    let currentFact = 0;
+    function showFunFact() {
+      const display = document.getElementById("fun-fact-text");
+      display.textContent = "💡 " + facts[currentFact];
+      currentFact = (currentFact + 1) % facts.length;
+    }
+
+    // 4. Dark Mode Toggle
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+
+    // 4.5 Hobbies Photo Slideshow
+    let hobbySlideIndex = 0;
+    function showHobbySlide(index) {
+      const slides = document.querySelectorAll("#hobbies-slideshow .hobby-slide");
+      const dots = document.querySelectorAll("#hobbies .dot");
+      if (!slides.length) return;
+
+      if (index >= slides.length) hobbySlideIndex = 0;
+      else if (index < 0) hobbySlideIndex = slides.length - 1;
+      else hobbySlideIndex = index;
+
+      slides.forEach((slide, i) => {
+        slide.style.display = i === hobbySlideIndex ? "block" : "none";
+      });
+      dots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === hobbySlideIndex);
+      });
+    }
+
+    function changeHobbySlide(step) {
+      showHobbySlide(hobbySlideIndex + step);
+    }
+
+    function goToHobbySlide(index) {
+      showHobbySlide(index);
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      showHobbySlide(0);
+    });
+
+    // 4.6 Countdown, Accent Picker, FAQ, Guestbook & Celebrate
+    function updateDueCountdown() {
+      const target = new Date("2026-12-05T23:59:00").getTime();
+      const diff = Math.max(0, target - Date.now());
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+      const el = document.getElementById("due-countdown");
+      if (el) el.textContent = `${days}d : ${hours}h : ${mins}m : ${secs}s`;
+    }
+    setInterval(updateDueCountdown, 1000);
+    window.addEventListener("DOMContentLoaded", updateDueCountdown);
+
+    function setAccent(primary, dark) {
+      document.documentElement.style.setProperty("--accent", primary);
+      document.documentElement.style.setProperty("--accent-dark", dark);
+    }
+
+    function toggleFaq(btn) {
+      const answer = btn.nextElementSibling;
+      answer.classList.toggle("open");
+    }
+
+    function addGuestEntry(e) {
+      e.preventDefault();
+      const nameInput = document.getElementById("guest-name");
+      const msgInput = document.getElementById("guest-msg");
+      const list = document.getElementById("guestbook-list");
+      const li = document.createElement("li");
+      li.innerHTML = `<strong>${escapeHtml(nameInput.value.trim())}:</strong> ${escapeHtml(msgInput.value.trim())}`;
+      list.prepend(li);
+      nameInput.value = "";
+      msgInput.value = "";
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, (m) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+
+    function celebrateProject() {
+      const note = document.getElementById("celebrate-note");
+      if (note) note.textContent = "🎉 Great job, Sergee! Term 2 Personal Portfolio is looking solid!";
+    }
+
+    // 5. Sprint Bot: HTML5 Canvas Endless Runner (Fitted inside #games card)
+    (() => {
+      const VIEW_W = 560, VIEW_H = 300;
+      const STEP = 1 / 120;
+      const GRAVITY = 2400;
+      const JUMP_SPEED = 820;
+      const FAST_FALL = 3;
+      const START_SPEED = 320;
+      const SPEED_UP = 9;
+      const MAX_SPEED = 760;
+      const PX = 80;
+      const MARGIN = 4;
+      const COLORS = {
+        skyTop: "#ff9e6b", skyLow: "#ffe2b8", far: "#c77b8f", near: "#e0a072",
+        sand: "#f1c27d", line: "#c98f4f", bot: "#3d4a6b", visor: "#5cf2ff",
+        spike: "#2ec4b6", drone: "#e63e6d", text: "#2a1f3d"
+      };
+
+      const canvas = document.getElementById("game");
+      const ctx = canvas.getContext("2d");
+      let scale = 1, W = VIEW_W, H = VIEW_H, groundY = 240;
+      let cssW = 560, cssH = 300;
+
+      let runner, obstacles, sparks, dist, speed, nextGap, runTime, score, best = 0, state, overAt = 0;
+
+      function reset() {
+        runner = { alt: 0, vy: 0, onGround: true, duck: false, buffer: 0 };
+        obstacles = []; sparks = [];
+        dist = 0; speed = START_SPEED; nextGap = 0; runTime = 0; score = 0;
+        state = "ready";
+      }
+
+      function begin() {
+        if (state === "ready") state = "playing";
+        else if (state === "over" && performance.now() - overAt > 500) { reset(); state = "playing"; }
+      }
+
+      function spawn() {
+        if (dist > 1500 && Math.random() < Math.min(0.45, 0.2 + dist / 40000)) {
+          obstacles.push({ kind: "drone", x: W + 20, w: 40, alt: 30, h: 24 });
+        } else {
+          const n = 1 + Math.floor(Math.random() * (speed > 420 ? 3 : 2));
+          obstacles.push({ kind: "spikes", x: W + 20, w: n * 22, alt: 0, h: 30 + Math.random() * 18 });
+        }
+        nextGap = speed * (0.7 + Math.random() * 0.8) + 140;
+      }
+
+      function runnerBox() {
+        const low = runner.duck && runner.onGround;
+        return { x: PX, w: low ? 40 : 30, alt: runner.alt, h: low ? 26 : 44 };
+      }
+
+      function hits(a, b) {
+        const side = b.kind === "spikes" ? MARGIN + 3 : MARGIN;
+        return a.x + MARGIN < b.x + b.w - side && a.x + a.w - MARGIN > b.x + side &&
+          a.alt + MARGIN < b.alt + b.h - MARGIN && a.alt + a.h - MARGIN > b.alt + MARGIN;
+      }
+
+      function update(dt) {
+        runTime += dt;
+        speed = Math.min(MAX_SPEED, speed + SPEED_UP * dt);
+        dist += speed * dt;
+        score = Math.floor(dist / 10);
+
+        const r = runner;
+        r.buffer -= dt;
+        if (r.buffer > 0 && r.onGround) { r.vy = JUMP_SPEED; r.onGround = false; r.buffer = 0; }
+        if (!holding("jump") && r.vy > JUMP_SPEED * 0.45) r.vy = JUMP_SPEED * 0.45;
+        r.duck = holding("duck");
+        r.vy -= GRAVITY * (r.duck && !r.onGround ? FAST_FALL : 1) * dt;
+        r.alt += r.vy * dt;
+        if (r.alt <= 0) { r.alt = 0; r.vy = 0; r.onGround = true; }
+
+        for (const o of obstacles) o.x -= speed * dt;
+        obstacles = obstacles.filter((o) => o.x + o.w > -40);
+        const lastOne = obstacles[obstacles.length - 1];
+        if (lastOne ? lastOne.x + lastOne.w < W - nextGap : runTime > 1) spawn();
+
+        const box = runnerBox();
+        if (obstacles.some((o) => hits(box, o))) crash();
+      }
+
+      function crash() {
+        state = "over";
+        overAt = performance.now();
+        best = Math.max(best, score);
+        for (let i = 0; i < 30; i++) {
+          const a = Math.random() * Math.PI * 2, v = 60 + Math.random() * 240;
+          sparks.push({ x: PX + 15, alt: runner.alt + 22, vx: Math.cos(a) * v, vy: Math.sin(a) * v, t: 0.8 });
+        }
+      }
+
+      function resize() {
+        const parent = canvas.parentElement;
+        cssW = Math.max(280, parent.clientWidth - 32);
+        cssH = Math.min(340, Math.max(240, Math.round(cssW * 0.52)));
+        const dpr = window.devicePixelRatio || 1;
+        canvas.style.width = cssW + "px";
+        canvas.style.height = cssH + "px";
+        canvas.width = Math.round(cssW * dpr);
+        canvas.height = Math.round(cssH * dpr);
+        scale = Math.min(cssW / VIEW_W, cssH / VIEW_H);
+        W = cssW / scale;
+        H = cssH / scale;
+        groundY = Math.min(H - 50, H / 2 + 100);
+        draw();
+      }
+
+      function hills(par, spacing, height, color, round) {
+        const off = dist * par;
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.moveTo(0, groundY);
+        for (let i = Math.floor(off / spacing) - 1; i * spacing - off < W + spacing; i++) {
+          const x = i * spacing - off, h = height * (0.5 + 0.5 * Math.abs(Math.sin(i * 12.9898)));
+          ctx.lineTo(x, groundY);
+          if (round) ctx.quadraticCurveTo(x + spacing / 2, groundY - h * 2, x + spacing, groundY);
+          else { ctx.lineTo(x + spacing / 2, groundY - h); ctx.lineTo(x + spacing, groundY); }
+        }
+        ctx.lineTo(W, groundY);
+        ctx.fill();
+      }
+
+      function drawRunner() {
+        const r = runner, low = r.duck && r.onGround, y = groundY - r.alt;
+        const step = r.onGround ? Math.sin(dist * 0.06) * 4 : -4;
+        ctx.fillStyle = COLORS.bot;
+        if (low) {
+          ctx.fillRect(PX, y - 26, 40, 18);
+          ctx.fillRect(PX + 4, y - 8, 10, 8); ctx.fillRect(PX + 26, y - 8, 10, 8);
+          ctx.fillStyle = COLORS.visor;
+          ctx.fillRect(PX + 26, y - 22, 12, 6);
+          return;
+        }
+        ctx.fillRect(PX, y - 44, 30, 30);
+        ctx.fillRect(PX + 4, y - 14 - Math.max(0, step), 8, 14);
+        ctx.fillRect(PX + 18, y - 14 - Math.max(0, -step), 8, 14);
+        ctx.fillRect(PX + 7, y - 54, 3, 10);
+        ctx.fillStyle = COLORS.visor;
+        ctx.fillRect(PX + 14, y - 38, 14, 8);
+        ctx.beginPath(); ctx.arc(PX + 8.5, y - 55, 3, 0, Math.PI * 2); ctx.fill();
+      }
+
+      function draw() {
+        const dpr = window.devicePixelRatio || 1;
+        ctx.setTransform(dpr * scale, 0, 0, dpr * scale, 0, 0);
+        const sky = ctx.createLinearGradient(0, 0, 0, groundY);
+        sky.addColorStop(0, COLORS.skyTop);
+        sky.addColorStop(1, COLORS.skyLow);
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, W, groundY);
+        if (!runner) return;
+
+        const night = Math.max(0, -Math.cos(dist / 12000 * Math.PI));
+        ctx.fillStyle = `rgba(30, 20, 70, ${night * 0.55})`;
+        ctx.fillRect(0, 0, W, groundY);
+        hills(0.1, 160, 90, COLORS.far, false);
+        hills(0.35, 120, 40, COLORS.near, true);
+
+        ctx.fillStyle = COLORS.sand;
+        ctx.fillRect(0, groundY, W, H - groundY);
+        ctx.fillStyle = COLORS.line;
+        ctx.fillRect(0, groundY, W, 3);
+        for (let x = -(dist % 40); x < W; x += 40) ctx.fillRect(x, groundY + 12, 14, 3);
+        for (let x = -(dist % 70); x < W; x += 70) ctx.fillRect(x + 30, groundY + 30, 6, 3);
+
+        for (const o of obstacles) {
+          const top = groundY - o.alt - o.h;
+          if (o.kind === "spikes") {
+            ctx.fillStyle = COLORS.spike;
+            ctx.beginPath();
+            for (let x = o.x; x < o.x + o.w - 1; x += 22) {
+              ctx.moveTo(x, groundY); ctx.lineTo(x + 11, top); ctx.lineTo(x + 22, groundY);
+            }
+            ctx.fill();
+          } else {
+            ctx.fillStyle = COLORS.drone;
+            ctx.beginPath(); ctx.ellipse(o.x + 20, top + 15, 20, 9, 0, 0, Math.PI * 2); ctx.fill();
+            ctx.fillRect(o.x + (Math.floor(runTime * 20) % 2 ? 2 : 10), top, 28, 3);
+            ctx.fillStyle = "#ffffff";
+            ctx.fillRect(o.x + 6, top + 12, 6, 5);
+          }
+        }
+        if (state !== "over") drawRunner();
+        for (const s of sparks) {
+          ctx.globalAlpha = Math.max(0, s.t / 0.8);
+          ctx.fillStyle = s.t > 0.5 ? COLORS.visor : COLORS.bot;
+          ctx.fillRect(s.x - 3, groundY - s.alt - 3, 6, 6);
+        }
+        ctx.globalAlpha = 1;
+        drawText(night);
+      }
+
+      function drawText(night) {
+        const dpr = window.devicePixelRatio || 1, sw = cssW, sh = cssH, size = Math.min(sw, sh);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.fillStyle = night > 0.5 ? "#ffffff" : COLORS.text;
+        ctx.textBaseline = "middle";
+        ctx.textAlign = "right";
+        ctx.font = "700 14px ui-monospace, Menlo, Consolas, monospace";
+        ctx.fillText(`HI ${String(best).padStart(5, "0")} ${String(score).padStart(5, "0")}`, sw - 12, 18);
+        ctx.textAlign = "center";
+
+        if (state === "playing" && runTime < 4 && touchUI) {
+          ctx.font = "600 13px system-ui, sans-serif";
+          ctx.fillText("Hold here to duck", sw * 0.2, sh - 20);
+          ctx.fillText("Tap here to jump", sw * 0.7, sh - 20);
+        }
+        if (state === "playing") return;
+
+        ctx.fillStyle = "rgba(42, 31, 61, 0.62)";
+        ctx.fillRect(0, 0, sw, sh);
+        ctx.fillStyle = "#ffffff";
+        ctx.font = `800 ${Math.max(24, size * 0.085)}px system-ui, sans-serif`;
+        ctx.fillText(state === "over" ? "Game over" : "Sprint Bot", sw / 2, sh * 0.24);
+
+        const lines = state === "over"
+          ? [`Score ${score} · Best ${best}`, "Tap or press Space to run again"]
+          : [
+              "Jump the crystals, duck under the drones",
+              "Space / Up / W: jump (hold higher) · Down / S: duck",
+              "Phone: tap to jump, hold left side to duck",
+              "Press Space or tap to start"
+            ];
+        ctx.font = `500 ${Math.max(12, size * 0.042)}px system-ui, sans-serif`;
+        lines.forEach((l, i) => ctx.fillText(l, sw / 2, sh * 0.42 + i * Math.max(20, size * 0.068)));
+      }
+
+      let last = 0, acc = 0;
+      function loop(now) {
+        const dt = Math.min(0.25, (now - last) / 1000);
+        last = now;
+        if (state === "playing") {
+          acc += dt;
+          while (acc >= STEP && state === "playing") { update(STEP); acc -= STEP; }
+        }
+        for (const s of sparks) { s.x += s.vx * dt; s.alt = Math.max(0, s.alt + s.vy * dt); s.vy -= GRAVITY * 0.5 * dt; s.t -= dt; }
+        sparks = sparks.filter((s) => s.t > 0);
+        draw();
+        requestAnimationFrame(loop);
+      }
+
+      const keys = {}, pointers = new Map();
+      let touchUI = navigator.maxTouchPoints > 0;
+      const holding = (k) => keys[k] || [...pointers.values()].includes(k);
+      const jump = () => { runner.buffer = 0.12; };
+
+      const BIND = { Space: "jump", ArrowUp: "jump", KeyW: "jump", ArrowDown: "duck", KeyS: "duck" };
+      window.addEventListener("keydown", (e) => {
+        const k = BIND[e.code];
+        if (k && state === "playing") e.preventDefault();
+        if (k) keys[k] = true;
+        if (state !== "playing") {
+          if ((k === "jump" || e.code === "Enter") && !e.repeat && document.activeElement.tagName !== "INPUT") {
+            e.preventDefault();
+            begin();
+          }
+          return;
+        }
+        if (k === "jump" && !e.repeat) jump();
+      });
+      window.addEventListener("keyup", (e) => { if (BIND[e.code]) keys[BIND[e.code]] = false; });
+
+      canvas.addEventListener("pointerdown", (e) => {
+        if (e.pointerType === "touch") touchUI = true;
+        if (state !== "playing") { begin(); return; }
+        const rect = canvas.getBoundingClientRect();
+        const relX = (e.clientX - rect.left) / rect.width;
+        const k = relX < 0.4 ? "duck" : "jump";
+        pointers.set(e.pointerId, k);
+        if (k === "jump") jump();
+      });
+      const release = (e) => pointers.delete(e.pointerId);
+      canvas.addEventListener("pointerup", release);
+      canvas.addEventListener("pointercancel", release);
+      window.addEventListener("blur", () => { for (const k in keys) keys[k] = false; pointers.clear(); });
+
+      window.addEventListener("resize", resize);
+      reset();
+      resize();
+      requestAnimationFrame((t) => { last = t; loop(t); });
+    })();
+  </script>
+
+</body>
+</html>
